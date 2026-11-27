@@ -187,6 +187,34 @@ footer{border-top:1px solid var(--ln);padding:2.2rem 0;color:var(--mute);font-si
 @media (max-width:900px){.lk a:not(.bt),.tm{display:none}.hero .w,.jn,.card,.cs-g{grid-template-columns:1fr}.ph{width:min(62%,230px);order:-1}.cp.a{left:-10px}.cp.b{right:-10px}.card{position:relative;top:0;padding:1.4rem}.cn,.cl,.pr{grid-template-columns:1fr 1fr}.fg{grid-template-columns:1fr 1fr}.jl{position:relative;top:0}section{padding:4.5rem 0}.pn{padding:1.4rem}.hero{min-height:auto}#rope{height:230px}}
 @media (max-width:520px){.cl,.pr,.cn,.fg{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .l span{transform:none}html{scroll-behavior:auto}.sx{opacity:1}}
+ /* ===== tables + forms (added) ===== */
+.mk-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:2rem}
+.mk-tw{border:1px solid var(--ln);border-radius:8px;background:linear-gradient(160deg,var(--bg2),var(--bg));overflow:hidden}
+.mk-sc{overflow-x:auto}
+.mk-t{width:100%;min-width:430px;border-collapse:collapse;font-size:.92rem}
+.mk-t caption{text-align:left;padding:1.3rem 1.4rem .9rem;font:500 .75rem var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--a2)}
+.mk-t th,.mk-t td{padding:.75rem 1.4rem;text-align:left;border-top:1px solid var(--ln);vertical-align:top}
+.mk-t thead th{font:500 .7rem var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mk-t tbody th{font-weight:600;color:var(--ink)}
+.mk-t td{color:var(--mute)}
+.mk-t tbody tr{transition:background .2s}
+.mk-t tbody tr:hover{background:color-mix(in srgb,var(--a) 9%,transparent)}
+.mk-lv{display:inline-block;padding:.12rem .55rem;border-radius:3px;font:500 .7rem var(--m);text-transform:uppercase;background:rgba(139,92,246,.16);color:var(--a2)}
+.mk-grid.mk-forms{margin-top:3rem;align-items:start}
+.mk-form{padding:2rem;border:1px solid var(--ln);border-radius:20px;background:var(--bg2);box-shadow:0 30px 60px -40px rgba(0,0,0,.8)}
+.mk-form h3{font-size:clamp(1.5rem,2.6vw,2rem);margin:.5rem 0 .4rem}
+.mk-form>p.mk-note{color:var(--mute);font-size:.95rem;margin-bottom:1.4rem}
+.mk-f{display:grid;gap:.4rem;margin:0 0 1rem;padding:0;border:0;min-width:0}
+.mk-f label,.mk-f legend{font:500 .72rem var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding:0}
+.mk-f input[type=text],.mk-f input[type=email],.mk-f select,.mk-f textarea{width:100%;padding:.8rem 1rem;border:1px solid var(--ln);border-radius:10px;background:var(--bg);color:var(--ink);font:400 .95rem var(--b);transition:border-color .2s,box-shadow .2s}
+.mk-f textarea{min-height:110px;resize:vertical}
+.mk-f input:focus-visible,.mk-f select:focus-visible,.mk-f textarea:focus-visible{outline:none;border-color:var(--a2);box-shadow:0 0 0 3px rgba(139,92,246,.22)}
+.mk-opts{display:flex;flex-wrap:wrap;gap:.5rem}
+.mk-opts label{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .8rem;border:1px solid var(--ln);border-radius:999px;font:500 .85rem var(--b);letter-spacing:0;text-transform:none;color:var(--ink);cursor:pointer}
+.mk-opts input{accent-color:var(--a)}
+.mk-form .bt{margin-top:.4rem}
+.mk-s{min-height:1.4rem;margin-top:.9rem;color:var(--a2);font-size:.9rem}
+@media (max-width:900px){.mk-grid{grid-template-columns:1fr}.mk-form{padding:1.4rem}}
 </style></head>
 <body>
 <div id="ld" aria-hidden="true"><b>MK</b><span id="ldn">000</span></div>
@@ -218,7 +246,35 @@ footer{border-top:1px solid var(--ln);padding:2.2rem 0;color:var(--mute);font-si
 
 <section id="stack"><div class="w"><p class="mono rv">03 / Technology constellation</p><h2 class="rv">Tools I actually use.</h2>
 <div class="cn rv" id="cn"></div><div class="pn rv" id="tu" aria-live="polite"><p class="mono">Select a technology</p></div></div></section>
+<div class="mk-grid rv">
+  <div class="mk-tw"><div class="mk-sc">
+    <table class="mk-t">
+      <caption>Skills at a glance</caption>
+      <thead><tr><th scope="col">Skill</th><th scope="col">Used in</th><th scope="col">Level</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">React</th><td>Mattchat interface</td><td><span class="mk-lv">Strong</span></td></tr>
+        <tr><th scope="row">JavaScript</th><td>Mattchat, this portfolio</td><td><span class="mk-lv">Strong</span></td></tr>
+        <tr><th scope="row">Supabase / PostgreSQL</th><td>Auth and data for Mattchat</td><td><span class="mk-lv">Strong</span></td></tr>
+        <tr><th scope="row">LLM integrations</th><td>Curry AI, provider failover</td><td><span class="mk-lv">Strong</span></td></tr>
+        <tr><th scope="row">Git &amp; GitHub</th><td>Kiswahili Grammar Tutor</td><td><span class="mk-lv">Growing</span></td></tr>
+        <tr><th scope="row">C</th><td>University coursework</td><td><span class="mk-lv">Growing</span></td></tr>
+      </tbody>
+    </table>
+  </div></div>
 
+  <div class="mk-tw"><div class="mk-sc">
+    <table class="mk-t">
+      <caption>Education &amp; achievements</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">Milestone</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">2024</th><td>Finished high school</td><td>Litein High School</td></tr>
+        <tr><th scope="row">2025</th><td>Started BSc Computer Science</td><td>DeKUT</td></tr>
+        <tr><th scope="row">2026</th><td>1st place, hackathon (DeKUT Hub Curry)</td><td>DeKUT</td></tr>
+        <tr><th scope="row">2026</th><td>1 of 8 selected for Kiswahili Grammar Tutor</td><td>DeKUT</td></tr>
+      </tbody>
+    </table>
+  </div></div>
+</div>
 <section id="journey"><div class="w"><div class="jn"><div class="jl"><p class="mono">My story</p><h2>Let’s go back in time.</h2><div id="yr" aria-hidden="true">2024</div><div class="jp"><i id="jp"></i></div></div><div class="tl" id="tl"></div></div></div></section>
 
 <section class="ph2"><div class="w"><p class="mono">05 / Engineering philosophy</p>
@@ -228,6 +284,37 @@ footer{border-top:1px solid var(--ln);padding:2.2rem 0;color:var(--mute);font-si
 <section class="ct" id="contact"><div class="w"><p class="av mono rv"><b></b>Available for internships &amp; new projects</p><h2 class="rv">Got a project? <span>Let’s build it together.</span></h2>
 <p class="sp rv">I’m looking for internships and engineering roles where I can build real products. Tell me what you’re working on and I’ll get back to you quickly.</p>
 <div class="cta rv"><a class="pill" href="mailto:mathewmutai99@gmail.com">mathewmutai99@gmail.com <i><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="bt" href="#work">See my work</a></div>
+ <div class="mk-grid mk-forms rv">
+  <form class="mk-form" data-subject="Project enquiry from your portfolio" action="mailto:mathewmutai99@gmail.com" method="post" enctype="text/plain">
+    <p class="mono">Form 01</p>
+    <h3>Project enquiry</h3>
+    <p class="mk-note">Tell me what you’re building and I’ll reply quickly.</p>
+    <div class="mk-f"><label for="pe-name">Your name</label><input type="text" id="pe-name" name="Name" required autocomplete="name"></div>
+    <div class="mk-f"><label for="pe-mail">Email</label><input type="email" id="pe-mail" name="Email" required autocomplete="email"></div>
+    <div class="mk-f"><label for="pe-type">Type of work</label>
+      <select id="pe-type" name="Type of work"><option>Internship</option><option>Full-time role</option><option>Freelance project</option><option>Collaboration</option></select></div>
+    <div class="mk-f"><label for="pe-msg">Message</label><textarea id="pe-msg" name="Message" required></textarea></div>
+    <button class="bt p" type="submit">Send enquiry</button>
+    <p class="mk-s" role="status" aria-live="polite"></p>
+  </form>
+
+  <form class="mk-form" data-subject="CV request from your portfolio" action="mailto:mathewmutai99@gmail.com" method="post" enctype="text/plain">
+    <p class="mono">Form 02</p>
+    <h3>Request my CV</h3>
+    <p class="mk-note">Recruiters and teams: tell me who you are and I’ll send it over.</p>
+    <div class="mk-f"><label for="cv-name">Your name</label><input type="text" id="cv-name" name="Name" required autocomplete="name"></div>
+    <div class="mk-f"><label for="cv-mail">Email</label><input type="email" id="cv-mail" name="Email" required autocomplete="email"></div>
+    <div class="mk-f"><label for="cv-org">Company or school</label><input type="text" id="cv-org" name="Organisation" autocomplete="organization"></div>
+    <fieldset class="mk-f"><legend>I’m interested in</legend>
+      <div class="mk-opts">
+        <label><input type="checkbox" name="Interest" value="AI engineering" checked> AI engineering</label>
+        <label><input type="checkbox" name="Interest" value="Software engineering"> Software</label>
+        <label><input type="checkbox" name="Interest" value="Data"> Data</label>
+      </div></fieldset>
+    <button class="bt p" type="submit">Request CV</button>
+    <p class="mk-s" role="status" aria-live="polite"></p>
+  </form>
+</div>
 <div class="cl rv" id="cl"></div></div></section>
 </main>
 <footer><div class="w"><div class="fg"><div><b style="color:var(--ink);font:800 1.2rem var(--d)">Mathew Kibet Mutai</b><p style="margin-top:.5rem">AI developer and software engineer in progress. Kericho, Kenya.</p></div><div><h4>Navigate</h4><a href="#beyond">What I do</a><a href="#work">Projects</a><a href="#stack">Stack</a><a href="#journey">My story</a></div><div><h4>Status</h4><p>Open to internships</p><p>Based in Kenya</p><p>Local time <span id="tm2">--:--</span></p></div></div><p style="margin-top:2rem">© 2026 Mathew Kibet Mutai · Built by hand</p></div></footer>
@@ -247,7 +334,7 @@ var DO=[['AI Engineering','From a prompt to a product people rely on.',['LLM int
 ['Product & Systems','Thinking before building, and building for real users.',['Turning ideas into installable PWAs','Designing for real users, like DeKUT students','UML and system analysis','Scheduling and concurrency fundamentals'],['PWA','UML','OS'],2]];
 var PR=[
 {n:'Mattchat',s:'Live',i:'img/mattchat.jpg',t:['React 18','Supabase','PostgreSQL','Vercel','PWA','AI integrations'],l:[['Open live project','https://mattchat-nine.vercel.app']],f:[['Overview','A private, ad-free messaging app where chat, calls, Gmail, WhatsApp and your calendar live in one place, with Curry AI drafting replies and catching what you’d forget.'],['Problem','People switch between separate apps for chat, email, tasks and AI help.'],['Solution','One place where conversations, email and an assistant work together.'],['My contribution','Designed, built and deployed it myself, from interface to backend.'],['Architecture','React PWA front end, Supabase for auth and data, an AI provider layer, hosted on Vercel.'],['Key decisions','A PWA for installability. Hiding the AI provider so the experience stays seamless.'],['Challenges','API quotas, token accounting and keeping usage displays accurate.'],['Lessons','Features don’t matter until people return. Retention is the real test.']]},
-{n:'Curry AI',i:'img/curry-ai.jpg',s:'Live in Mattchat · agents & RAG in progress',w:1,t:['LLM APIs','Failover','Agents','RAG'],l:[['See it inside Mattchat','https://mattchat-nine.vercel.app']],f:[['Overview','The AI assistant inside Mattchat, built to summarise, draft and help complete tasks.'],['Problem','AI features fail when one provider hits its limits, and users shouldn’t have to care.'],['Solution','A provider layer that can switch between models such as Gemini, Groq and OpenRouter.'],['My contribution','Designed and built the integrations and usage handling.'],['Architecture','Request, then router, then model provider, then response, with usage tracking.'],['Key decisions','Abstract providers behind one interface so any can be swapped, and keep memory private: Curry only learns from chats the user chooses to share.'],['Challenges','Quota exhaustion across providers and incorrect balance displays.'],['Lessons','Reliable AI products are as much about plumbing as prompts.']]},
+{n:'Curry AI',i:'img/curry-ai.jpg',s:'Live in Mattchat · agents & RAG in progress',w:1,t:['LLM APIs','Failover','Agents','RAG'],l:[['Open in Curry','https://curryai.vercel.app']],f:[['Overview','The AI assistant inside Mattchat, built to summarise, draft and help complete tasks.'],['Problem','AI features fail when one provider hits its limits, and users shouldn’t have to care.'],['Solution','A provider layer that can switch between models such as Gemini, Groq and OpenRouter.'],['My contribution','Designed and built the integrations and usage handling.'],['Architecture','Request, then router, then model provider, then response, with usage tracking.'],['Key decisions','Abstract providers behind one interface so any can be swapped, and keep memory private: Curry only learns from chats the user chooses to share.'],['Challenges','Quota exhaustion across providers and incorrect balance displays.'],['Lessons','Reliable AI products are as much about plumbing as prompts.']]},
 {n:'DeKUT Hub / Curry',i:'img/dekut-hub.jpg',s:'1st place · DeKUT hackathon',t:['Curry stack','RAG (proposed)','Maps (proposed)'],l:[],f:[['Overview','A university-focused assistant that helps students find information and services at DeKUT. It won first position at a DeKUT hackathon, with a cash prize.'],['Problem','New and returning students struggle to find buildings, services and answers.'],['Solution','A services hub with a room finder, Ask Curry, a fresher guide and quick links such as the student portal, all searchable in one place.'],['My contribution','Concept, product design and prototyping on top of Curry, presented with my team at the hackathon.'],['Architecture','Proposed: Curry with a knowledge base of verified university content.'],['Key decisions','Answer from trusted university sources rather than guessing.'],['Challenges','Gathering accurate data and building reliable campus navigation.'],['Lessons','Designing for a real institution forces clarity about who the user is.']]},
 {n:'Kiswahili Grammar Tutor',s:'Selected co-developer · ongoing',w:1,t:['Git','GitHub','Team workflow'],l:[['View repository','https://github.com/will-genius/Kiswahili-grammar-tutor']],f:[['Overview','A chatbot that helps people learn Kiswahili grammar, developed with a company. I’m one of 8 DeKUT students selected to co-develop it.'],['Problem','Learners need patient, accurate grammar practice.'],['Solution','A conversational tutor.'],['My contribution','I joined as a co-developer on a shared codebase. My specific contributions will be listed here as they ship.'],['Architecture','Being studied as I onboard onto the repository.'],['Key decisions','Learning the team’s workflow before changing shared code.'],['Challenges','Working in someone else’s codebase without disrupting teammates.'],['Lessons','Collaboration is a different skill from solo building.']]}];
 var TE=[['Programming',[['C','Coursework in structures, arrays and pointers.'],['JavaScript','Powers Mattchat’s front end and this page.'],['TypeScript','On my path for larger, safer codebases.']]],['Frontend',[['React','Builds Mattchat’s interface (React 18).'],['HTML','Structure and accessibility for Mattchat and this site.'],['CSS','Mattchat’s dark, glass-style design and this page.']]],['Backend and data',[['Supabase','Auth, database and backend services for Mattchat.'],['PostgreSQL','The database under Supabase, plus relational design from my coursework.'],['Database design','ERDs, keys and dependencies in university modules.']]],['AI and tools',[['LLM integrations','Curry uses several model providers with failover.'],['RAG','Experiments for knowledge-based assistance such as DeKUT Curry.'],['AI agents','Exploring multi-agent collaboration for Curry.'],['Git and GitHub','Version control and teamwork on shared repositories.'],['Vercel','Deploys Mattchat and this portfolio.']]]];
@@ -418,4 +505,17 @@ nx.fillStyle=dm<140?'#A78BFA':INK;nx.beginPath();nx.arc(a.x,a.y,dm<140?2.4:1.6,0
 (function lp(){if(vis)dr();if(!rm)requestAnimationFrame(lp)})();
 if(!rm)setTimeout(function(){if(ST)ST.refresh()},1500);
 })();
-</script></body></html>
+</script>
+<script>
+document.querySelectorAll('.mk-form').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var lines=[];new FormData(f).forEach(function(v,k){lines.push(k+': '+v)});
+    location.href='mailto:mathewmutai99@gmail.com?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(lines.join('\n'));
+    f.querySelector('.mk-s').textContent='Opening your email app… if nothing happens, write to mathewmutai99@gmail.com.';
+    setTimeout(function(){f.reset()},600);
+  });
+});
+</script>
+
+</body></html>
