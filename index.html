@@ -215,42 +215,7 @@ footer{border-top:1px solid var(--ln);padding:2.2rem 0;color:var(--mute);font-si
 .mk-form .bt{margin-top:.4rem}
 .mk-s{min-height:1.4rem;margin-top:.9rem;color:var(--a2);font-size:.9rem}
 @media (max-width:900px){.mk-grid{grid-template-columns:1fr}.mk-form{padding:1.4rem}}
-</style>
-/* ===== Calm palette: neutral base + one muted blue accent ===== */
-:root{--bg:#0E0F11;--bg2:#16181B;--ink:#ECECEA;--mute:#9A9CA1;--a:#6F8DB5;--a2:#9DB3CF;--ln:rgba(255,255,255,.09)}
-:root[data-theme=light]{--bg:#F6F5F2;--bg2:#ECEAE5;--ink:#17181A;--mute:#5B5E63;--ln:rgba(23,24,26,.13);--a:#3F5F8A;--a2:#3F5F8A}
-
-/* flat text instead of gradient headline */
-h1 .l:nth-child(2) span{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--a2)}
-
-/* remove glows, spinning ring, floating chips, hover spotlight */
-.hero::after{background:linear-gradient(transparent 75%,var(--bg))}
-.ph::before{display:none}
-.ph img{box-shadow:none;border:1px solid var(--ln)}
-.cp{animation:none}
-.pn::before{display:none}
-.sx.in::before{box-shadow:none}
-.tc::before{box-shadow:none}
-#ring.big{background:transparent}
-.mk-lv{background:var(--bg);border:1px solid var(--ln)}
-.mk-f input:focus-visible,.mk-f select:focus-visible,.mk-f textarea:focus-visible{box-shadow:none}
-.bt.p:hover{background:var(--a2);border-color:var(--a2);color:var(--bg)}
-.bt.p{color:var(--bg)}
-.card,.mk-form,.rm-c{box-shadow:none}
-#room{background:var(--bg)}
-.tl::after{background:var(--a)}
-
-/* doors: quiet slate tones, no gold, no warm glow */
-.door:nth-child(1){--dc:#4A5568!important;--dc2:#343B47!important}
-.door:nth-child(2){--dc:#4F5B66!important;--dc2:#38414A!important}
-.door:nth-child(3){--dc:#55606B!important;--dc2:#3C454E!important}
-.door:nth-child(4){--dc:#5A6470!important;--dc2:#404851!important}
-.pl{background:var(--bg2);color:var(--ink);border:1px solid var(--ln);box-shadow:none}
-.hd{background:var(--mute);box-shadow:none}
-.hd::before{background:var(--mute)}
-.gl::before{background:radial-gradient(80% 60% at 50% 100%,rgba(255,255,255,.14),transparent 72%)}
-.en{background:var(--ink);color:var(--bg)}
-</head>
+</style></head>
 <body>
 <div id="ld" aria-hidden="true"><b>MK</b><span id="ldn">000</span></div>
 <div id="bar" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
